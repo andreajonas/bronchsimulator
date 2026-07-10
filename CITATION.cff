@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "BronchSim: a free virtual bronchoscopy trainer"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Jonas
+    given-names: Andrea
+    affiliation: "Stanford University School of Medicine"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- add your ORCID
+version: "1.0.0"
+date-released: "2026-07-09"
+license: CC-BY-4.0
+url: "https://bronchsimulator.com"
+repository-code: "https://github.com/USERNAME/bronchsim"   # <-- if you use GitHub
+keywords:
+  - bronchoscopy
+  - medical education
+  - airway anatomy
+  - tracheobronchial tree
+  - simulation
+  - pulmonary
+abstract: >-
+  BronchSim is a free, browser-based virtual bronchoscopy trainer. Learners
+  navigate a first-person bronchoscope along the centerline of a real, CT-derived
+  airway to learn lobar and segmental tracheobronchial anatomy, with an on-demand
+  labeling/quiz mode and a schematic position map.
+# doi: "10.5281/zenodo.XXXXXXX"   # <-- add the Zenodo DOI after publishing
